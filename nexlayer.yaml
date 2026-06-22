@@ -1,0 +1,15 @@
+application:
+  name: komga
+  pods:
+  - name: app
+    image: gotson/komga:latest
+    path: /
+    servicePorts:
+    - 25600
+    volumes:
+    - name: komga-config
+      mountPath: /config
+      size: 5Gi
+    - name: komga-data
+      mountPath: /data
+      size: 20Gi
